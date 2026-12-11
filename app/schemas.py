@@ -20,5 +20,5 @@ class MensagemSaida(BaseModel):
     cliente_id: str
     pergunta: str
     resposta: str
-    intencao: str  # qual "assunto" o bot entendeu (horario, preco, etc.)
+    intencao: str  # qual "assunto" o bot entendeu (horario, preco, etc.; "desconhecida" = IA fora e palavra-chave não achou)
     criado_em: datetime
